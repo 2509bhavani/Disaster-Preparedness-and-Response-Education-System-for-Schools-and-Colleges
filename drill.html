@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drill</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Earthquake Drill</h1>
+    <p>What should you do first during an earthquake?</p>
+
+    <form method="post" action="/result">
+        <input type="hidden" name="username" value="{{ name }}">
+
+        <input type="radio" name="answer" value="correct" required>
+        Drop, Cover, Hold<br><br>
+
+        <input type="radio" name="answer" value="wrong">
+        Run outside immediately<br><br>
+
+        <input type="radio" name="answer" value="wrong">
+        Use elevator<br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Disaster Preparedness System</h1>
+    <h2>Login Page</h2>
+
+    <form method="post" action="/dashboard">
+        <input type="text" name="username" placeholder="Enter your name" required>
+        <br><br>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+</body>
+</html>

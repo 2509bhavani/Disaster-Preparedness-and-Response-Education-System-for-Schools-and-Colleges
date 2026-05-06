@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Learning Module</title>
+    <!-- CSS LINK (THIS IS VERY IMPORTANT) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Earthquake Preparedness</h1>
+
+    <ul>
+        <li>Drop, Cover, and Hold</li>
+        <li>Stay away from windows and glass</li>
+        <li>Do not use elevators</li>
+        <li>Move to open areas after shaking stops</li>
+    </ul>
+
+    <!-- BUTTON STYLE LINK -->
+    <a class="action-link" href="/drill?name={{ name }}">Start Earthquake Drill</a>
+
+</div>
+
+</body>
+</html>
